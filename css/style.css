@@ -27,7 +27,7 @@ body {
 	line-height: 1.38;
 	color: rgba(130, 130, 130, 1);
 }
-.menu-item:hover .menu-link{
+.menu-item:hover .menu-link {
 	color: rgba(7, 7, 7, 1);
 }
 .hero-title {
@@ -40,11 +40,14 @@ body {
 .hero-img > img {
 	width: 100%;
 }
-.about {
+.about,
+.portfolio {
 	background-color: rgba(246, 246, 246, 1);
 	padding: 100px 0;
 }
-.about-title {
+.about-title,
+.skills-title,
+.portfolio-title {
 	color: rgba(7, 7, 7, 1);
 	font-size: 34px;
 	font-weight: 700;
@@ -63,14 +66,6 @@ body {
 }
 .skills {
 	padding: 100px 0;
-}
-.skills-title {
-	color: rgba(7, 7, 7, 1);
-	font-size: 34px;
-	font-weight: 700;
-	line-height: 1.35;
-	text-align: center;
-	margin-bottom: 20px;
 }
 .skills-subtitle {
 	color: rgba(7, 7, 7, 1);
@@ -107,4 +102,19 @@ body {
 .skills-rating {
 	display: flex;
 	justify-content: space-between;
+}
+.portfolio-item:not(:last-child) {
+	margin-bottom: 70px;
+}
+.portfolio-img {
+	margin-bottom: 40px;
+}
+.portfolio-name {
+	text-align: center;
+	color: var(--Black, rgba(7, 7, 7, 1));
+	font-family: "Open Sans", sans-serif;
+	font-size: 18px;
+	line-height: 1.38;
+	text-align: center;
+	text-decoration-line: underline;
 }
