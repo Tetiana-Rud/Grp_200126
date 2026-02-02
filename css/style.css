@@ -6,7 +6,7 @@ body {
 	max-width: 970px;
 	margin: 0 auto;
 }
-.header {
+.nav {
 	padding: 25px 0;
 	border-bottom: 1px solid rgba(130, 130, 130, 1);
 	margin-bottom: 12px;
@@ -47,7 +47,8 @@ body {
 }
 .about-title,
 .skills-title,
-.portfolio-title {
+.portfolio-title,
+.contacts-title {
 	color: rgba(7, 7, 7, 1);
 	font-size: 34px;
 	font-weight: 700;
@@ -70,7 +71,6 @@ body {
 .skills-subtitle {
 	color: rgba(7, 7, 7, 1);
 	font-size: 18px;
-	font-weight: 400;
 	line-height: 1.38;
 	text-align: center;
 	margin-bottom: 50px;
@@ -117,4 +117,44 @@ body {
 	line-height: 1.38;
 	text-align: center;
 	text-decoration-line: underline;
+}
+.footer {
+	padding: 100px 0;
+}
+.contacts-subtitle {
+	color: rgba(7, 7, 7, 1);
+	font-family: "Open Sans", sans-serif;
+	font-size: 18px;
+	line-height: 1.38;
+	text-align: center;
+	margin-bottom: 60px;
+}
+.contacts-btn {
+	border-radius: 22px;
+	background: rgba(7, 7, 7, 1);
+	color: rgba(255, 255, 255, 1);
+	font-family: "Open Sans", sans-serif;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.38;
+	text-align: center;
+	padding: 10px 16px;
+	margin: 0 auto 30px;
+	display: block;
+}
+.contacts-social {
+	max-width: 310px;
+	margin: 0 auto 60px;
+	display: flex;
+	justify-content: space-between;
+}
+.contacts-text > p {
+	max-width: 200px;
+	margin: 0 auto;
+	color: rgba(130, 130, 130, 1);
+	font-family: "Open Sans", sans-serif;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.35;
+	text-align: center;
 }
